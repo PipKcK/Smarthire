@@ -1,0 +1,25 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <mask id="mask0_156_102799" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+        <rect width="48" height="48" fill="url(#pattern0_156_102799)"/>
+        <g clip-path="url(#clip0_156_102799)">
+            <rect x="13" y="8" width="22" height="32" rx="11" fill="url(#pattern1_156_102799)"/>
+            <circle opacity="0.5" cx="15" cy="24" r="2" fill="#141414"/>
+            <circle cx="29" cy="24" r="6" fill="#CA252B"/>
+        </g>
+    </mask>
+    <g mask="url(#mask0_156_102799)">
+        <rect x="0.00177002" y="-6.10352e-05" width="48" height="48" fill="#141414"/>
+    </g>
+    <defs>
+        <pattern id="pattern0_156_102799" patternContentUnits="objectBoundingBox" width="1" height="1">
+            <use xlink:href="#image0_156_102799"/>
+        </pattern>
+        <pattern id="pattern1_156_102799" patternContentUnits="objectBoundingBox" width="1" height="1">
+            <use xlink:href="#image0_156_102799" transform="matrix(1.45455 0 0 1 -0.227273 0)"/>
+        </pattern>
+        <clipPath id="clip0_156_102799">
+            <rect x="13" y="8" width="22" height="32" rx="11" fill="white"/>
+        </clipPath>
+        <image id="image0_156_102799" width="1" height="1" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAQSURBVHgBAQUA+v8AAAAAAAAFAAFkeJU4AAAAAElFTkSuQmCC"/>
+    </defs>
+</svg>
