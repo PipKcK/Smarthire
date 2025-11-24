@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:smarthire/theme/app_colors.dart';
 import 'package:smarthire/widget/app_text.dart';
 import 'package:smarthire/widget/app_button.dart';
 import 'package:smarthire/view/7_create_profile.dart';
-import 'package:smarthire/view/13_job_profile.dart';
 import 'package:flutter/material.dart';
 
 class JobApplicationScreen extends StatefulWidget {
@@ -51,37 +51,22 @@ class _JobApplicationScreenState extends State<JobApplicationScreen> {
                 });
               },
             )),
-            //const Spacer(),
-            SizedBox(
+            const Spacer(),
+            Container(
+              height: 64,
               width: double.infinity,
-              child: ElevatedButton(
-                onPressed: selectedPost != null
-                    ? () {
-                  final int index = jobPosts.indexOf(selectedPost!);
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (context) => job_profile(
-                        activeIndex: index,
-                        jobtitle: selectedPost!,
-                      ),
-                    ),
-                  );
-                }
-                    : null,
-                style: ButtonStyle(
-                  backgroundColor: MaterialStateProperty.resolveWith<Color>(
-                        (Set<MaterialState> states) {
-                      if (states.contains(MaterialState.disabled)) {
-                        return Colors.grey;
-                      }
-                      return Colors.red;
-                    },
-                  ),
-                ),
-                child: const Text('Next'),
+              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
+              child: AppButton(
+                text: "Job application",
+                height: 24,
+                width: 320,
+                paddingLR: 0,
+                paddingTB: 0,
+                onPressed: selectedPost != null? () => context.push('/job_profile/0/$selectedPost') : null,
               ),
             ),
+
+
           ],
         ),
       ),

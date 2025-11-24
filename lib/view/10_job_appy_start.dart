@@ -1,6 +1,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
+import 'package:go_router/go_router.dart';
 import 'package:smarthire/theme/app_colors.dart';
 import 'package:smarthire/widget/app_text.dart';
 import 'package:smarthire/widget/app_button.dart';
@@ -37,10 +38,7 @@ class SmarthireDashboard extends StatelessWidget {
                       fit: BoxFit.contain,
                     )
                   ),
-                   /*app_dropdown_button (header: "a", options: ["En", "Hi"],
-                    value: languageapplication, ddheight: 20,
-                    onChanged: (selected) => languageapplication = selected),
-*/
+
 
                  DropdownButton<String>(
                     value: "English",
@@ -135,9 +133,7 @@ class SmarthireDashboard extends StatelessWidget {
                 width: 320,
                 paddingLR: 0,
                 paddingTB: 0,
-                onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => const JobApplicationScreen()),
-                ),
+                onPressed: () => context.push('/select-applytitle'),
               ),
             ),
             const SizedBox(height: 16),

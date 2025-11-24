@@ -1,5 +1,6 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:smarthire/theme/app_colors.dart';
 import 'package:smarthire/widget/app_text.dart';
 import 'package:smarthire/widget/app_button.dart';
@@ -194,7 +195,6 @@ class _CreateProfileOtherState extends State<CreateProfileOther> {
             // Fixed bottom button
             Container(
 
-              color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
@@ -205,10 +205,7 @@ class _CreateProfileOtherState extends State<CreateProfileOther> {
                 width: 320,
                 paddingLR: 0,
                 paddingTB: 0,
-                onPressed: isNextEnabled
-                    ? () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => SmarthireDashboard()),
-                ) : null,
+                onPressed: isNextEnabled? () => context.push('/SmarthireDashboard') : null,
 
               ),
             ),

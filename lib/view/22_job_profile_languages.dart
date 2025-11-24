@@ -268,7 +268,6 @@ class _JobProfileLanguageState extends State<job_profile_languages> {
               ),
             ),
             Container(
-              color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),

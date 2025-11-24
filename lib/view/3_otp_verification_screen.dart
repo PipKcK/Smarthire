@@ -108,7 +108,7 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
       resizeToAvoidBottomInset: true,
       appBar: AppBar(
         backgroundColor: Colors.white,
-        title: const LanguageChip(),
+        title: Align(alignment: Alignment.centerRight, child: const LanguageChip(),),
       ),
       body: SafeArea(
         child: Center(
@@ -155,6 +155,7 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
                 // OTP boxes
                 Container(
                   width: 360,
+                  height: 100,
                   padding: const EdgeInsets.fromLTRB(20, 10, 20, 10),
                   alignment: Alignment.centerLeft,
                   child: Row(
@@ -168,17 +169,14 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
                   ),
                 ),
 
-                const SizedBox(height: 40),
+                const SizedBox(height: 80),
 
                 // Verify button (disabled until 4 digits entered)
                 Container(
                   width: 360,
-                  padding: const EdgeInsets.fromLTRB(20, 10, 20, 10),
-                  child: AppButton(
-                    text: 'Verify',
-                    onPressed: _isOtpComplete
-                        ? () => context.go('/profile-introduction')
-                        : null,
+                  padding: const EdgeInsets.fromLTRB(24, 10, 24, 10),
+                  child: AppButton(height: 44, width: 320, text: 'Verify',
+                    onPressed: _isOtpComplete ? () => context.go('/profile-introduction') : null,
                   ),
                 ),
               ],

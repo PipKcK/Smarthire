@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:smarthire/theme/app_colors.dart';
 import 'package:smarthire/widget/app_text.dart';
 import 'package:smarthire/widget/app_text_input.dart';
@@ -79,7 +80,7 @@ class _CreateProfilePersonalState extends State<create_profile_personal> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.debugColor.withOpacity(0.3),
+      //backgroundColor: AppColors.debugColor.withOpacity(0.3),
 
       body: SafeArea(
         child: Column(
@@ -193,22 +194,21 @@ class _CreateProfilePersonalState extends State<create_profile_personal> {
             ),
 
             // Fixed bottom button
+
             Container(
-              color: AppColors.red.withOpacity(0.3),
+
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
               child: AppButton(
                 text: "Next",
-                height: 24,
+                height: 44,
                 width: 320,
                 paddingLR: 0,
                 paddingTB: 0,
-                onPressed: isNextEnabled
-                    ? () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => UploadAdhaarScreen1(activeIndex: 2)),
-                )
-                    : null,
+                onPressed: isNextEnabled? () => context.push('/create_profile/2') : null,
+
+
               ),
             ),
           ],

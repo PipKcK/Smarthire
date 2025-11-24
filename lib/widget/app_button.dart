@@ -70,6 +70,7 @@ class AppButton extends StatelessWidget {
   }
 }
 
+/*
 class UploadButton extends StatelessWidget {
   final VoidCallback onPressed;
 
@@ -100,3 +101,48 @@ class UploadButton extends StatelessWidget {
     );
   }
 }
+*/
+
+class UploadButton extends StatelessWidget {
+  final VoidCallback onPressed;
+  final String assetPath;       // SVG path (upload/scan/etc.)
+  final double width;           // button width
+  final double height;          // button height
+  final EdgeInsetsGeometry padding;
+
+  const UploadButton({
+    super.key,
+    required this.onPressed,
+    required this.assetPath,
+    this.width = 154,
+    this.height = 100,
+    this.padding = const EdgeInsets.symmetric(horizontal: 16, vertical: 19),
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      width: width,
+      height: height,
+      child: TextButton(
+        onPressed: onPressed,
+        style: TextButton.styleFrom(
+          padding: EdgeInsets.zero,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(8),
+            side: BorderSide(color: Colors.grey.shade300),
+          ),
+          backgroundColor: Colors.white,
+        ),
+        child: Container(
+          padding: padding,
+          child: SvgPicture.asset(
+            assetPath,
+            fit: BoxFit.contain,
+          ),
+        ),
+      ),
+    );
+  }
+}
+

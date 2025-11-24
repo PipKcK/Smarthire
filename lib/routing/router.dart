@@ -23,6 +23,9 @@ import 'package:smarthire/view/22_job_profile_languages.dart';
 import 'package:smarthire/view/23_job_profile_appointment.dart';
 import 'package:smarthire/view/24_job_profile_payment.dart';
 
+
+
+
 final appRouter = GoRouter(
   initialLocation: '/',
   routes: [
@@ -59,12 +62,33 @@ final appRouter = GoRouter(
       builder: (_, _) => const UploadAdhaarScreen(),
     ),
     GoRoute(
+      path: '/SmarthireDashboard',
+      name: 'SmarthireDashboard',
+      builder: (_, _) => SmarthireDashboard(),
+    ),
+    GoRoute(
+      path: '/select-applytitle',
+      name: 'select-applytitle',
+      builder: (_, _) => const JobApplicationScreen(),
+    ),
+    GoRoute(
       path: '/camera-upload/:uploadorscan',
       name: 'cameraUpload',
 
       builder: (context, state) {
         final uploadorscan = state.pathParameters['uploadorscan'] == 'true';
         return CameraUpload(uploadorscan: uploadorscan);
+      },
+    ),
+    GoRoute(
+      path: '/create_profile/:activeIndex',
+      name: 'create_profile',
+
+      builder: (context, state) {
+        final activeIndexStr = state.pathParameters['activeIndex'] ?? '1';
+        final index = int.tryParse(activeIndexStr) ?? 0;
+        return create_profile(activeIndex: index);
+
       },
     ),
     GoRoute(
@@ -108,11 +132,6 @@ final appRouter = GoRouter(
       path: '/job_profile_documents',
       name: 'job_profile_documents',
       builder: (_, _) => const job_profile_documents(),
-    ),
-    GoRoute(
-      path: '/job_apply_selecttitle',
-      name: 'job_apply_selecttitle',
-      builder: (_, _) => const JobApplicationScreen(),
     ),
   ],
 );

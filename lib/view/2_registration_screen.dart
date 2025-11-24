@@ -50,7 +50,8 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        actions: const [LanguageChip()],
+        backgroundColor: Colors.white,
+        title: Align(alignment: Alignment.centerRight, child: const LanguageChip(),),
       ),
       resizeToAvoidBottomInset: true,
       body: SafeArea(
@@ -90,9 +91,11 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                 // Mobile number field
                 Container(
                   width: 360,
+                  height: 100,
                   padding: const EdgeInsets.fromLTRB(20, 10, 20, 10),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
+
                     children: [
                       const AppText(
                         'Mobile Number',
@@ -167,11 +170,8 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                 Container(
                   width: 360,
                   padding: const EdgeInsets.fromLTRB(20, 10, 20, 10),
-                  child: AppButton(
-                    text: 'Send OTP',
-                    onPressed: _isValid
-                        ? () => context.go('/otp-verification')
-                        : null,
+                  child: AppButton(height: 44, width: 320, text: 'Send OTP',
+                    onPressed: _isValid ? () => context.go('/otp-verification') : null,
                   ),
                 ),
               ],

@@ -31,14 +31,16 @@ class AppTextInput extends StatelessWidget {
       children: [
         AppText(
           isMandatory ? "$label *" : label,
-          fontWeight: 600,
+          fontWeight: 500,
           fontSize: 14,
           lineHeightPx: 18,
+          lineHeightPercent: 125,
           color: AppColors.subhead,
         ),
         const SizedBox(height: 4),
         Container(
           height: 47,
+          width: 320,
           child: TextField(
             controller: controller,
             enabled: isEnabled,

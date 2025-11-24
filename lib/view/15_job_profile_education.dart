@@ -86,7 +86,7 @@ class _JobProfileEducationState extends State<job_profile_education> {
                               app_dropdown_button(
                                 header: "Course/Degree Name *",
                                 options: ["Graduate", "Post Graduate", "Diploma", "Other"],
-                                value: entry.course,
+                                value: "Graduate",
                                 onChanged: (selected) => setState(() {
                                   entry.course = selected;
                                   checkMandatoryFields();
@@ -97,7 +97,7 @@ class _JobProfileEducationState extends State<job_profile_education> {
                               app_dropdown_button(
                                 header: "Board *",
                                 options: ["CBSE", "ICSE", "State Board", "Other"],
-                                value: entry.board,
+                                value: "CBSE",
                                 onChanged: (selected) => setState(() {
                                   entry.course = selected;
                                   checkMandatoryFields();
@@ -155,23 +155,8 @@ class _JobProfileEducationState extends State<job_profile_education> {
               ),
             ),
 
-/*            Container(
-              color: AppColors.red.withOpacity(0.3),
-              height: 64,
-              width: double.infinity,
-              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-              child: AppButton(
-                text: "Next",
-                height: 24,
-                width: 320,
-                paddingLR: 0,
-                paddingTB: 0,
-                onPressed: isNextEnabled? () => context.push('/job_profile/2/Security%20Guard') : null,
 
-              ),
-            ),*/
             Container(
-              color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),

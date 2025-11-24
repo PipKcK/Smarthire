@@ -112,21 +112,7 @@ class _JobProfileDocumentsState extends State<job_profile_documents> {
               ),
             ),
 
-            // Bottom Button
-            Container(
-              color: AppColors.red.withOpacity(0.3),
-              height: 64,
-              width: double.infinity,
-              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-              child: AppButton(
-                text: "Next",
-                height: 24,
-                width: 320,
-                paddingLR: 0,
-                paddingTB: 0,
-                onPressed: isNextEnabled? () => context.push('/job_profile/3/Security%20Guard') : null,
-              ),
-            ),
+
           ],
         ),
       ),
@@ -231,9 +217,10 @@ class _JobProfileDocumentsState extends State<job_profile_documents> {
                             ),
                             child: Row(
                               children: [
+                                //UploadButton(onPressed: () => context.push('/upload-adhaar'),),
                                 UploadButton(
+                                  assetPath: 'assets/illustration/upload.svg',
                                   onPressed: () => context.push('/upload-adhaar'),
-
                                 ),
 
                                 const SizedBox(width: 12),
@@ -283,22 +270,8 @@ class _JobProfileDocumentsState extends State<job_profile_documents> {
                 ),
               ),
             ),
-/*            Container(
-              color: AppColors.red.withOpacity(0.3),
-              height: 64,
-              width: double.infinity,
-              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-              child: AppButton(
-                text: "Next",
-                height: 24,
-                width: 320,
-                paddingLR: 0,
-                paddingTB: 0,
-                onPressed: () => context.push('/job_profile/3/Security%20Guard'),
-              ),
-            ),*/
+
             Container(
-              color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),

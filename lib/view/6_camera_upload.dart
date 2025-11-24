@@ -1,14 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
+import 'package:go_router/go_router.dart';
 import 'package:smarthire/widget/app_text.dart';
 import 'package:smarthire/widget/app_button.dart';
-import 'package:smarthire/widget/language_chip.dart';
 import 'package:smarthire/theme/app_colors.dart';
 import 'package:smarthire/widget/upload_box.dart';
-import 'package:smarthire/widget/step_tags.dart';
-import 'package:dotted_border/dotted_border.dart';
-import 'package:smarthire/view/5_upload_adhaar_screen.dart';
-import 'package:smarthire/view/7_create_profile.dart';
+
 
 class CameraUpload extends StatefulWidget {
   final bool uploadorscan;
@@ -27,8 +23,9 @@ class _CameraUploadState extends State<CameraUpload> {
 
   @override
   Widget build(BuildContext context) {
-    final adh = MediaQuery.of(context).size.height - 198;
+    final adh = MediaQuery.of(context).size.height - 168;
     final String task = widget.uploadorscan ? "Upload": "Scan";
+
 
     return Scaffold(
       appBar: AppBar(
@@ -47,7 +44,7 @@ class _CameraUploadState extends State<CameraUpload> {
               children: [
                 // C1
                 Container(
-                    color: AppColors.red.withOpacity(0.3),
+
                     padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
                     height: adh,
                     width: 360,
@@ -85,20 +82,15 @@ class _CameraUploadState extends State<CameraUpload> {
                     padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
                     child: AppButton(
                       text: "Submit",
-                      height: 24,
+                      height: 44,
                       width: 320,
                       paddingLR: 0,
                       paddingTB: 0,
                       backgroundColor: AppColors.red, // active state color
-                      onPressed: isSubmitEnabled
-                          ? () {
-                        Navigator.of(context).push(
-                          MaterialPageRoute(
-                            builder: (_) => UploadAdhaarScreen1(activeIndex: 1),
-                          ),
-                        );
-                      }
-                          : null, // when null, button is disabled and uses gray colors
+                      onPressed: isSubmitEnabled? () => context.push('/create_profile/1') : null,
+
+                      //onPressed: isSubmitEnabled ? () {
+                        //Navigator.of(context).push( MaterialPageRoute(builder: (_) => create_profile(activeIndex: 1),));} : null, // when null, button is disabled and uses gray colors
                     )
                 )
               ],

@@ -123,22 +123,8 @@ class _JobProfileAddressState extends State<job_profile_address> {
                 ),
               ),
             ),
-/*            Container(
-              color: AppColors.red.withOpacity(0.3),
-              height: 64,
-              width: double.infinity,
-              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-              child: AppButton(
-                text: "Next",
-                height: 24,
-                width: 320,
-                paddingLR: 0,
-                paddingTB: 0,
-                onPressed: isNextEnabled ? () => context.push('/job_profile/4/Security%20Guard') : null,
-              ),
-            ),*/
+
             Container(
-              color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),

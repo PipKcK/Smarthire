@@ -8,24 +8,24 @@ import 'package:smarthire/view/8_create_profile_personal.dart';
 import 'package:smarthire/view/9_create_profile_other.dart';
 
 // Main screen
-class UploadAdhaarScreen1 extends StatelessWidget {
+class create_profile extends StatelessWidget {
   final int activeIndex;
 
 
-  UploadAdhaarScreen1({super.key, required this.activeIndex});
+  create_profile({super.key, required this.activeIndex});
 
   Widget getContentForTab(int index, BuildContext context) {
     switch (index) {
       case 0:
         return Container(
-          //color: AppColors.red.withOpacity(0.3),
+
             height: 562,
             width: 360,
             padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
             child: Column(
               children: [
                 SizedBox(
-                  //color: AppColors.red.withOpacity(0.3),
+
                   height: 50,
                   width: 320,
                   child: AppText(

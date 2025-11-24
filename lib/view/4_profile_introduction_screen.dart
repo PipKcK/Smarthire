@@ -15,7 +15,7 @@ class ProfileIntroductionScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.white,
-        title: const LanguageChip(),
+        title: Align(alignment: Alignment.centerRight, child: const LanguageChip(),),
       ),
       body: SafeArea(
         child: Center(
@@ -86,10 +86,10 @@ class ProfileIntroductionScreen extends StatelessWidget {
                 height: 64,
                 child: Padding(
                   padding: const EdgeInsets.fromLTRB(20, 10, 20, 10),
-                  child: AppButton(
-                    text: 'Verify Aadhaar',
-                    onPressed: () =>
-                        context.push('/upload-adhaar'),
+                  child: AppButton(height: 44, width: 320, text: 'Verify Aadhaar',
+                    //onPressed: () => context.push('/upload-adhaar'),
+                    onPressed: () => context.push('/create_profile/2'),
+                    //onPressed: () => context.push('/job_profile/0/Security%20Guard'),
                   ),
                 ),
               ),

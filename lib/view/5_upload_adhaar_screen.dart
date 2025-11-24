@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:smarthire/widget/app_text.dart';
-import 'package:smarthire/widget/app_text.dart';
+import 'package:smarthire/widget/app_button.dart';
 import 'package:smarthire/theme/app_colors.dart';
 import 'package:smarthire/view/6_camera_upload.dart';
 
@@ -12,14 +13,14 @@ class UploadAdhaarScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
         appBar: AppBar(
-          backgroundColor: Colors.white,
-          title: AppText(
-            "Create Profile",
-            fontWeight: 700,
-            fontSize: 20,
-            lineHeightPercent: 125,
-            color: AppColors.headline,
-          )
+            backgroundColor: Colors.white,
+            title: AppText(
+              "Create Profile",
+              fontWeight: 700,
+              fontSize: 20,
+              lineHeightPercent: 125,
+              color: AppColors.headline,
+            )
         ),
       body: SafeArea(
         child: Center(
@@ -32,7 +33,7 @@ class UploadAdhaarScreen extends StatelessWidget {
                     width: 360,
                     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 15),
                     child: Container(
-                      color: AppColors.debugColor.withOpacity(0.3),
+                      //color: AppColors.debugColor.withOpacity(0.3),
                       child: Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
@@ -93,14 +94,14 @@ class UploadAdhaarScreen extends StatelessWidget {
                 ),
                 // C2
                 Container(
-                  //color: AppColors.red.withOpacity(0.3),
+
                   height: 562,
                   width: 360,
                   padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
                   child: Column(
                     children: [
                       SizedBox(
-                        //color: AppColors.red.withOpacity(0.3),
+
                         height: 50,
                         width: 320,
                         child: AppText(
@@ -168,7 +169,7 @@ class UploadAdhaarScreen extends StatelessWidget {
                         child: Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
-                            Material(
+/*                            Material(
                               color: Colors.transparent, // keeps your custom Container styling
                               child: InkWell(
                                 borderRadius: BorderRadius.circular(8), // match Container radius
@@ -187,7 +188,7 @@ class UploadAdhaarScreen extends StatelessWidget {
                                     borderRadius: BorderRadius.circular(8),
                                   ),
                                   child: SvgPicture.asset(
-                                    'assets/icons/temp_upload.svg',
+                                    'assets/illustration/upload.svg',
                                     fit: BoxFit.contain,
                                   ),
                                 ),
@@ -212,12 +213,22 @@ class UploadAdhaarScreen extends StatelessWidget {
                                     borderRadius: BorderRadius.circular(8),
                                   ),
                                   child: SvgPicture.asset(
-                                    'assets/icons/temp_scan.svg',
+                                    'assets/illustration/scan.svg',
                                     fit: BoxFit.contain,
                                   ),
                                 ),
                               ),
+                            ),*/
+
+                            UploadButton(
+                              assetPath: 'assets/illustration/upload.svg',
+                              onPressed: () => context.push('/upload-adhaar/true'),
                             ),
+                            UploadButton(
+                              assetPath: 'assets/illustration/scan.svg',
+                              onPressed: () => context.push('/scan-adhaar'),
+                            ),
+
                           ],
                         )
                       ),
