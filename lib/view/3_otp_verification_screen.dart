@@ -107,8 +107,7 @@ class _OtpVerificationScreenState extends State<OtpVerificationScreen> {
       backgroundColor: Colors.white,
       resizeToAvoidBottomInset: true,
       appBar: AppBar(
-        backgroundColor: Colors.white,
-        title: const LanguageChip(),
+        actions: const [LanguageChip()],
       ),
       body: SafeArea(
         child: Center(

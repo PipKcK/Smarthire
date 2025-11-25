@@ -27,9 +27,7 @@ class _JobProfileAppointmentState extends State<job_profile_appointment> {
 
   final Map<String, List<String>> officeMap = {
     "New Delhi": [
-      "SIS Okhla, A-286, 2nd Floor, Okhla Phase I, New Delhi, Delhi 110020",
-      "SIS Okhla, A-286, 2nd Floor, Okhla Phase I, New Delhi, Delhi 110020",
-      "SIS Okhla, A-286, 2nd Floor, Okhla Phase I, New Delhi, Delhi 110020",
+      "SIS Okhla, A 286, 2nd Floor, Okhla Phase I, New Delhi, Delhi 110020",
     ],
     "Lucknow": [
       "SIS Lucknow, 1st Floor, Gomti Nagar, Lucknow, UP 226010",
@@ -195,7 +193,7 @@ class _JobProfileAppointmentState extends State<job_profile_appointment> {
               ),
             ),
             Container(
-              color: AppColors.red.withOpacity(0.3),
+              //color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),

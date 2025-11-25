@@ -32,7 +32,7 @@ class UploadAdhaarScreen extends StatelessWidget {
                     width: 360,
                     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 15),
                     child: Container(
-                      color: AppColors.debugColor.withOpacity(0.3),
+                      //color: AppColors.debugColor.withOpacity(0.3),
                       child: Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [

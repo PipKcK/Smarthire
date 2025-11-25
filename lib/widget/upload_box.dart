@@ -68,7 +68,6 @@ class _UploadBoxState extends State<UploadBox>
         radius: const Radius.circular(8),
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 20),
-          color: AppColors.debugColor.withOpacity(0.3),
           height: imagePath != null ? 173 : 94,
           width: 360,
           child: imagePath != null

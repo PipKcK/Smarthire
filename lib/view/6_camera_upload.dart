@@ -47,7 +47,6 @@ class _CameraUploadState extends State<CameraUpload> {
               children: [
                 // C1
                 Container(
-                    color: AppColors.red.withOpacity(0.3),
                     padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
                     height: adh,
                     width: 360,
@@ -79,7 +78,6 @@ class _CameraUploadState extends State<CameraUpload> {
                 ),
                 // C2
                 Container(
-                  //color: AppColors.debugColor.withOpacity(0.3),
                     height: 64,
                     width: 360,
                     padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),

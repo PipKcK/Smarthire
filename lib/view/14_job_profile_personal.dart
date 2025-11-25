@@ -156,7 +156,7 @@ class _JobProfilePersonalState extends State<job_profile_personal> {
 
             // Bottom Button
             Container(
-              color: AppColors.red.withOpacity(0.3),
+              //color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),

@@ -79,7 +79,7 @@ class _CreateProfilePersonalState extends State<create_profile_personal> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.debugColor.withOpacity(0.3),
+      //backgroundColor: AppColors.debugColor.withOpacity(0.3),
 
       body: SafeArea(
         child: Column(
@@ -194,7 +194,7 @@ class _CreateProfilePersonalState extends State<create_profile_personal> {
 
             // Fixed bottom button
             Container(
-              color: AppColors.red.withOpacity(0.3),
+              //color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),

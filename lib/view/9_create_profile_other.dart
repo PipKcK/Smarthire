@@ -191,10 +191,9 @@ class _CreateProfileOtherState extends State<CreateProfileOther> {
               ),
             ),
 
-            // Fixed bottom button
             Container(
 
-              color: AppColors.red.withOpacity(0.3),
+              //color: AppColors.red.withOpacity(0.3),
               height: 64,
               width: double.infinity,
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
